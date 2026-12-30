@@ -16,11 +16,11 @@
 #include <ArduinoJson.h>
 
 // ===== KONFIGURASI WIFI & SERVER NESTJS =====
-const char* WIFI_SSID = "OPPO A12";
-const char* WIFI_PASS = "emi180106";
+const char* WIFI_SSID = "";
+const char* WIFI_PASS = "";
 
 // Ganti dengan IP lokal laptop tempat NestJS berjalan (cek via ipconfig)
-const char* SERVER_BASE_URL = "http://192.168.43.251:3000/v1";
+const char* SERVER_BASE_URL = "http://<IP LOKAL>:3000/v1";
 const char* DEVICE_ID = "ESP8266-LAB-01";
 const char* DEVICE_NAME = "DHT22-Lab-Utama";
 
