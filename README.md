@@ -1,2 +1,26 @@
-# ESP8266-DHT22
-Smart Lab-Environment Monitor &amp; Light Control Berbasis ESP8266–DHT22 dengan Arsitektur Clean Layering NestJS dan BFF Lintas Platform
+Penyusun \& Kelompok
+
+
+
+Proyek  ini disusun oleh:
+
+
+
+Aulia Rachman
+
+
+
+Erick Je Tsani
+
+
+
+Adi Nugroho
+
+
+
+Irfan Kholiqul Izam
+
+
+
+Muhamad Agus Prakoso
+
